@@ -22,6 +22,8 @@ I had it tested against the same AI working without it, on 12 tasks with hidden 
 | Wrong edits with no warning | 10 | 1 |
 | Right edits a person still had to check | 0 | 16 |
 
+In a third test, OpenAI's Codex got every edit right with and without SceneWarden, so it made no difference there.
+
 The first version didn't help, and [that result is published too](https://github.com/IIKingIINothing/scenewarden#does-it-help). This is a small test on made up scenes, and the same family of AI built the tool, wrote the tasks and did the edits. The repository has the plan, the scripts, the verdicts and the analysis.
 
 ## SceneContract
